@@ -1,8 +1,0 @@
-## CosmosTime.Serialization.Dapper Namespace
-
-| Classes | |
-| :--- | :--- |
-| [DateTimeStoredAsUtcDateTimeHandler](CosmosTime.Serialization.Dapper.DateTimeStoredAsUtcDateTimeHandler.md 'CosmosTime.Serialization.Dapper.DateTimeStoredAsUtcDateTimeHandler') | How to use: add to top of Program.cs:<br/><br/>https://stackoverflow.com/questions/12510299/get-datetime-as-utc-with-dapper<br/><br/>SqlMapper.RemoveTypeMap(typeof(DateTime));<br/>SqlMapper.AddTypeHandler(typeof(DateTime), new DateTimeStoredAsDateTimeInUtcHandler()); |
-| [OffsetTimeStoredAsDateTimeOffsetHandler](CosmosTime.Serialization.Dapper.OffsetTimeStoredAsDateTimeOffsetHandler.md 'CosmosTime.Serialization.Dapper.OffsetTimeStoredAsDateTimeOffsetHandler') | How to use: add to top of Program.cs:<br/><br/>https://stackoverflow.com/questions/12510299/get-datetime-as-utc-with-dapper<br/><br/>SqlMapper.AddTypeHandler(typeof(UtcTime), new UtcOffsetTimeStoredAsDateTimeOffsetHandler()); |
-| [UtcTimeStoredAsDateTimeOffsetHandler](CosmosTime.Serialization.Dapper.UtcTimeStoredAsDateTimeOffsetHandler.md 'CosmosTime.Serialization.Dapper.UtcTimeStoredAsDateTimeOffsetHandler') | How to use: add to top of Program.cs:<br/><br/>https://stackoverflow.com/questions/12510299/get-datetime-as-utc-with-dapper<br/><br/>SqlMapper.AddTypeHandler(typeof(UtcTime), new UtcTimeStoredAsDateTimeOffsetHandler()); |
-| [UtcTimeStoredAsUtcDateTimeHandler](CosmosTime.Serialization.Dapper.UtcTimeStoredAsUtcDateTimeHandler.md 'CosmosTime.Serialization.Dapper.UtcTimeStoredAsUtcDateTimeHandler') | How to use: add to top of Program.cs:<br/><br/>https://stackoverflow.com/questions/12510299/get-datetime-as-utc-with-dapper<br/><br/>SqlMapper.AddTypeHandler(typeof(UtcTime), new UtcTimeStoredAsDateTimeInUtcHandler()); |
