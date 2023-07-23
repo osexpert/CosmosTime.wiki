@@ -1,5 +1,3 @@
-#### [CosmosTime](index 'index')
-
 ## CosmosTime Assembly
 
 | Namespaces | |
