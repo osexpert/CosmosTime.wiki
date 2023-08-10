@@ -17,9 +17,12 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 | Constructors | |
 | :--- | :--- |
 | [OffsetTime(UtcTime, TimeSpan)](CosmosTime.OffsetTime.OffsetTime(CosmosTime.UtcTime,System.TimeSpan) 'CosmosTime.OffsetTime.OffsetTime(CosmosTime.UtcTime, System.TimeSpan)') | offsetMinutes: utc+offsetMinutes=local |
-| [OffsetTime(int, int, int, int, int, int, int, TimeZoneInfo)](CosmosTime.OffsetTime.OffsetTime(int,int,int,int,int,int,int,System.TimeZoneInfo) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, int, int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Clock time |
-| [OffsetTime(int, int, int, int, int, int, TimeZoneInfo)](CosmosTime.OffsetTime.OffsetTime(int,int,int,int,int,int,System.TimeZoneInfo) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Clock time |
-| [OffsetTime(int, int, int, TimeZoneInfo)](CosmosTime.OffsetTime.OffsetTime(int,int,int,System.TimeZoneInfo) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Clock time |
+| [OffsetTime(int, int, int, int, int, int, int, TimeSpan)](CosmosTime.OffsetTime.OffsetTime(int,int,int,int,int,int,int,System.TimeSpan) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, int, int, int, int, System.TimeSpan)') | year, month, day, etc. in Clock time |
+| [OffsetTime(int, int, int, int, int, int, int, TimeZoneInfo)](CosmosTime.OffsetTime.OffsetTime(int,int,int,int,int,int,int,System.TimeZoneInfo) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, int, int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Clock time<br/>Will pick the offset from the tz |
+| [OffsetTime(int, int, int, int, int, int, TimeSpan)](CosmosTime.OffsetTime.OffsetTime(int,int,int,int,int,int,System.TimeSpan) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, int, int, int, System.TimeSpan)') | year, month, day, etc. in Clock time |
+| [OffsetTime(int, int, int, int, int, int, TimeZoneInfo)](CosmosTime.OffsetTime.OffsetTime(int,int,int,int,int,int,System.TimeZoneInfo) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Clock time<br/>Will pick the offset from the tz |
+| [OffsetTime(int, int, int, TimeSpan)](CosmosTime.OffsetTime.OffsetTime(int,int,int,System.TimeSpan) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, System.TimeSpan)') | year, month, day, etc. in Clock time |
+| [OffsetTime(int, int, int, TimeZoneInfo)](CosmosTime.OffsetTime.OffsetTime(int,int,int,System.TimeZoneInfo) 'CosmosTime.OffsetTime.OffsetTime(int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Clock time<br/>Will pick the offset from the tz |
 | [OffsetTime(long, TimeSpan)](CosmosTime.OffsetTime.OffsetTime(long,System.TimeSpan) 'CosmosTime.OffsetTime.OffsetTime(long, System.TimeSpan)') | ticks in Clock time |
 
 | Fields | |
@@ -41,10 +44,12 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 
 | Methods | |
 | :--- | :--- |
+| [Add(TimeSpan)](CosmosTime.OffsetTime.Add(System.TimeSpan) 'CosmosTime.OffsetTime.Add(System.TimeSpan)') | |
 | [AddTicks(long)](CosmosTime.OffsetTime.AddTicks(long) 'CosmosTime.OffsetTime.AddTicks(long)') | Add ticks |
 | [CompareTo(OffsetTime)](CosmosTime.OffsetTime.CompareTo(CosmosTime.OffsetTime) 'CosmosTime.OffsetTime.CompareTo(CosmosTime.OffsetTime)') | TODO |
 | [Equals(OffsetTime)](CosmosTime.OffsetTime.Equals(CosmosTime.OffsetTime) 'CosmosTime.OffsetTime.Equals(CosmosTime.OffsetTime)') | Equal if the Utc time is equal.<br/>So there can be two OffsetTime's with same Utc time but different Offsets, and they will be equal. |
 | [Equals(object)](CosmosTime.OffsetTime.Equals(object) 'CosmosTime.OffsetTime.Equals(object)') | Indicates whether this instance and a specified object are equal. |
+| [EqualsExact(OffsetTime)](CosmosTime.OffsetTime.EqualsExact(CosmosTime.OffsetTime) 'CosmosTime.OffsetTime.EqualsExact(CosmosTime.OffsetTime)') | Also check that offset is the same |
 | [FromLocalDateTime(DateTime, TimeSpan)](CosmosTime.OffsetTime.FromLocalDateTime(System.DateTime,System.TimeSpan) 'CosmosTime.OffsetTime.FromLocalDateTime(System.DateTime, System.TimeSpan)') | TODO |
 | [FromUnspecifiedDateTime(DateTime, TimeSpan)](CosmosTime.OffsetTime.FromUnspecifiedDateTime(System.DateTime,System.TimeSpan) 'CosmosTime.OffsetTime.FromUnspecifiedDateTime(System.DateTime, System.TimeSpan)') | TODO |
 | [FromUtcDateTime(DateTime, TimeSpan)](CosmosTime.OffsetTime.FromUtcDateTime(System.DateTime,System.TimeSpan) 'CosmosTime.OffsetTime.FromUtcDateTime(System.DateTime, System.TimeSpan)') | TODO |

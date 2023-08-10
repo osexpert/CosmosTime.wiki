@@ -6,13 +6,13 @@
 TODO
 
 ```csharp
-public CosmosTime.ClockTime AddTicks(long t);
+public CosmosTime.ClockTime AddTicks(long ticks);
 ```
 #### Parameters
 
-<a name='CosmosTime.ClockTime.AddTicks(long).t'></a>
+<a name='CosmosTime.ClockTime.AddTicks(long).ticks'></a>
 
-`t` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')
+`ticks` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')
 
 #### Returns
 [ClockTime](CosmosTime.ClockTime 'CosmosTime.ClockTime')

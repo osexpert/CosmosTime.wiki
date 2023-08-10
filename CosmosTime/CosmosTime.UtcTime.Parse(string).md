@@ -3,7 +3,7 @@
 
 ## UtcTime.Parse(string) Method
 
-Only allows {utc}Z or {local}[+-]{offset}
+Only allows Iso formats {utc}Z or {local}[+-]{offset}
 
 ```csharp
 public static CosmosTime.UtcTime Parse(string str);

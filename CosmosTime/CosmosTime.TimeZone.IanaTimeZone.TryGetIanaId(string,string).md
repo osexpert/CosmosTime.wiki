@@ -6,13 +6,13 @@
 TODO
 
 ```csharp
-public static bool TryGetIanaId(string windows_or_Iana_Id, out string ianaId);
+public static bool TryGetIanaId(string ianaId_or_windowsId, out string ianaId);
 ```
 #### Parameters
 
-<a name='CosmosTime.TimeZone.IanaTimeZone.TryGetIanaId(string,string).windows_or_Iana_Id'></a>
+<a name='CosmosTime.TimeZone.IanaTimeZone.TryGetIanaId(string,string).ianaId_or_windowsId'></a>
 
-`windows_or_Iana_Id` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`ianaId_or_windowsId` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 <a name='CosmosTime.TimeZone.IanaTimeZone.TryGetIanaId(string,string).ianaId'></a>
 

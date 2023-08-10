@@ -6,7 +6,7 @@
 TODO
 
 ```csharp
-public static bool TryGetWindowsId(string ianaId, out string winId);
+public static bool TryGetWindowsId(string ianaId, out string windowsId);
 ```
 #### Parameters
 
@@ -14,9 +14,9 @@ public static bool TryGetWindowsId(string ianaId, out string winId);
 
 `ianaId` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
-<a name='CosmosTime.TimeZone.IanaTimeZone.TryGetWindowsId(string,string).winId'></a>
+<a name='CosmosTime.TimeZone.IanaTimeZone.TryGetWindowsId(string,string).windowsId'></a>
 
-`winId` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+`windowsId` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')

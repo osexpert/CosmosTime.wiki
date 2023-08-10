@@ -1,4 +1,4 @@
-## CosmosTime 0.0.2
+## CosmosTime 0.0.3
 
 ## CosmosTime Assembly
 

@@ -3,7 +3,8 @@
 
 ## OffsetTime(int, int, int, int, int, int, TimeZoneInfo) Constructor
 
-year, month, day, etc. in Clock time
+year, month, day, etc. in Clock time  
+Will pick the offset from the tz
 
 ```csharp
 public OffsetTime(int year, int month, int day, int hour, int minute, int second, System.TimeZoneInfo tz);

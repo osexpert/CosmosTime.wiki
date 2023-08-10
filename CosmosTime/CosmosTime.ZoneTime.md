@@ -26,11 +26,11 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 | [ZoneTime(OffsetTime, TimeZoneInfo)](CosmosTime.ZoneTime.ZoneTime(CosmosTime.OffsetTime,System.TimeZoneInfo) 'CosmosTime.ZoneTime.ZoneTime(CosmosTime.OffsetTime, System.TimeZoneInfo)') | TODO |
 | [ZoneTime(UtcTime, TimeZoneInfo)](CosmosTime.ZoneTime.ZoneTime(CosmosTime.UtcTime,System.TimeZoneInfo) 'CosmosTime.ZoneTime.ZoneTime(CosmosTime.UtcTime, System.TimeZoneInfo)') | TODO |
 | [ZoneTime(int, int, int, int, int, int, int, TimeZoneInfo)](CosmosTime.ZoneTime.ZoneTime(int,int,int,int,int,int,int,System.TimeZoneInfo) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, int, int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Zone time |
-| [ZoneTime(int, int, int, int, int, int, int, TimeZoneInfo, TimeSpan)](CosmosTime.ZoneTime.ZoneTime(int,int,int,int,int,int,int,System.TimeZoneInfo,System.TimeSpan) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, int, int, int, int, System.TimeZoneInfo, System.TimeSpan)') | year, month, day, etc. in Zone time<br/>Both tz and offset? Yes, in case you want to choose offset (or you simply know it up front) |
+| [ZoneTime(int, int, int, int, int, int, int, TimeZoneInfo, TimeSpan)](CosmosTime.ZoneTime.ZoneTime(int,int,int,int,int,int,int,System.TimeZoneInfo,System.TimeSpan) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, int, int, int, int, System.TimeZoneInfo, System.TimeSpan)') | year, month, day, etc. in Zone time<br/>Both tz and offset? Yes, in case you want to choose offset if ambigous time (or you simply know it up front) |
 | [ZoneTime(int, int, int, int, int, int, TimeZoneInfo)](CosmosTime.ZoneTime.ZoneTime(int,int,int,int,int,int,System.TimeZoneInfo) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Zone time |
-| [ZoneTime(int, int, int, int, int, int, TimeZoneInfo, TimeSpan)](CosmosTime.ZoneTime.ZoneTime(int,int,int,int,int,int,System.TimeZoneInfo,System.TimeSpan) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, int, int, int, System.TimeZoneInfo, System.TimeSpan)') | year, month, day, etc. in Clock time |
+| [ZoneTime(int, int, int, int, int, int, TimeZoneInfo, TimeSpan)](CosmosTime.ZoneTime.ZoneTime(int,int,int,int,int,int,System.TimeZoneInfo,System.TimeSpan) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, int, int, int, System.TimeZoneInfo, System.TimeSpan)') | year, month, day, etc. in Clock time<br/>Both tz and offset? Yes, in case you want to choose offset if ambigous time (or you simply know it up front) |
 | [ZoneTime(int, int, int, TimeZoneInfo)](CosmosTime.ZoneTime.ZoneTime(int,int,int,System.TimeZoneInfo) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, System.TimeZoneInfo)') | year, month, day, etc. in Zone time |
-| [ZoneTime(int, int, int, TimeZoneInfo, TimeSpan)](CosmosTime.ZoneTime.ZoneTime(int,int,int,System.TimeZoneInfo,System.TimeSpan) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, System.TimeZoneInfo, System.TimeSpan)') | year, month, day, etc. in Zone time |
+| [ZoneTime(int, int, int, TimeZoneInfo, TimeSpan)](CosmosTime.ZoneTime.ZoneTime(int,int,int,System.TimeZoneInfo,System.TimeSpan) 'CosmosTime.ZoneTime.ZoneTime(int, int, int, System.TimeZoneInfo, System.TimeSpan)') | year, month, day, etc. in Zone time<br/>Both tz and offset? Yes, in case you want to choose offset if ambigous time (or you simply know it up front) |
 
 | Properties | |
 | :--- | :--- |
@@ -49,18 +49,22 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 | [AddClockHours(double)](CosmosTime.ZoneTime.AddClockHours(double) 'CosmosTime.ZoneTime.AddClockHours(double)') | TODO |
 | [AddClockMinutes(double)](CosmosTime.ZoneTime.AddClockMinutes(double) 'CosmosTime.ZoneTime.AddClockMinutes(double)') | TODO |
 | [AddClockSeconds(double)](CosmosTime.ZoneTime.AddClockSeconds(double) 'CosmosTime.ZoneTime.AddClockSeconds(double)') | TODO |
+| [AddClockTicks(long)](CosmosTime.ZoneTime.AddClockTicks(long) 'CosmosTime.ZoneTime.AddClockTicks(long)') | TODO |
 | [AddUtc(TimeSpan)](CosmosTime.ZoneTime.AddUtc(System.TimeSpan) 'CosmosTime.ZoneTime.AddUtc(System.TimeSpan)') | TODO |
 | [AddUtcHours(double)](CosmosTime.ZoneTime.AddUtcHours(double) 'CosmosTime.ZoneTime.AddUtcHours(double)') | TODO |
 | [AddUtcMinutes(double)](CosmosTime.ZoneTime.AddUtcMinutes(double) 'CosmosTime.ZoneTime.AddUtcMinutes(double)') | TODO |
 | [AddUtcSeconds(double)](CosmosTime.ZoneTime.AddUtcSeconds(double) 'CosmosTime.ZoneTime.AddUtcSeconds(double)') | TODO |
+| [AddUtcTicks(long)](CosmosTime.ZoneTime.AddUtcTicks(long) 'CosmosTime.ZoneTime.AddUtcTicks(long)') | TODO |
 | [CompareTo(ZoneTime)](CosmosTime.ZoneTime.CompareTo(CosmosTime.ZoneTime) 'CosmosTime.ZoneTime.CompareTo(CosmosTime.ZoneTime)') | TODO |
 | [Equals(ZoneTime)](CosmosTime.ZoneTime.Equals(CosmosTime.ZoneTime) 'CosmosTime.ZoneTime.Equals(CosmosTime.ZoneTime)') | Equal if the Utc time is equal.<br/>The offset is ignored, it is only used to make local times.<br/>The tz is ignored, Utc is valid on its own |
 | [Equals(object)](CosmosTime.ZoneTime.Equals(object) 'CosmosTime.ZoneTime.Equals(object)') | TODO |
+| [EqualsExact(ZoneTime)](CosmosTime.ZoneTime.EqualsExact(CosmosTime.ZoneTime) 'CosmosTime.ZoneTime.EqualsExact(CosmosTime.ZoneTime)') | Also check that offset and zone is the same |
 | [FromLocalDateTime(DateTime)](CosmosTime.ZoneTime.FromLocalDateTime(System.DateTime) 'CosmosTime.ZoneTime.FromLocalDateTime(System.DateTime)') | TODO |
 | [FromUnspecifiedDateTime(DateTime, TimeZoneInfo)](CosmosTime.ZoneTime.FromUnspecifiedDateTime(System.DateTime,System.TimeZoneInfo) 'CosmosTime.ZoneTime.FromUnspecifiedDateTime(System.DateTime, System.TimeZoneInfo)') | TODO |
 | [FromUtcDateTime(DateTime)](CosmosTime.ZoneTime.FromUtcDateTime(System.DateTime) 'CosmosTime.ZoneTime.FromUtcDateTime(System.DateTime)') | DateTime must be Kind.Utc, else will throw<br/>TODO: why not allow Local?? Does now. |
 | [GetHashCode()](CosmosTime.ZoneTime.GetHashCode() 'CosmosTime.ZoneTime.GetHashCode()') | TODO |
 | [Now(TimeZoneInfo)](CosmosTime.ZoneTime.Now(System.TimeZoneInfo) 'CosmosTime.ZoneTime.Now(System.TimeZoneInfo)') | Get Now in a zone (time will always be utc, but the offset captured will depend on the tz, and if ambigous, one will be chosen for you (standard time)) |
+| [ParseCosmosDb(string, TimeSpan, string)](CosmosTime.ZoneTime.ParseCosmosDb(string,System.TimeSpan,string) 'CosmosTime.ZoneTime.ParseCosmosDb(string, System.TimeSpan, string)') | Parse fixed length utc time |
 | [SubtractClock(ZoneTime)](CosmosTime.ZoneTime.SubtractClock(CosmosTime.ZoneTime) 'CosmosTime.ZoneTime.SubtractClock(CosmosTime.ZoneTime)') | TODO |
 | [SubtractClock(TimeSpan)](CosmosTime.ZoneTime.SubtractClock(System.TimeSpan) 'CosmosTime.ZoneTime.SubtractClock(System.TimeSpan)') | TODO |
 | [SubtractUtc(ZoneTime)](CosmosTime.ZoneTime.SubtractUtc(CosmosTime.ZoneTime) 'CosmosTime.ZoneTime.SubtractUtc(CosmosTime.ZoneTime)') | TODO |

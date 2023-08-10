@@ -4,7 +4,7 @@
 ## ZoneTime(int, int, int, int, int, int, int, TimeZoneInfo, TimeSpan) Constructor
 
 year, month, day, etc. in Zone time  
-Both tz and offset? Yes, in case you want to choose offset (or you simply know it up front)
+Both tz and offset? Yes, in case you want to choose offset if ambigous time (or you simply know it up front)
 
 ```csharp
 public ZoneTime(int year, int month, int day, int hour, int minute, int second, int millis, System.TimeZoneInfo tz, System.TimeSpan offset);

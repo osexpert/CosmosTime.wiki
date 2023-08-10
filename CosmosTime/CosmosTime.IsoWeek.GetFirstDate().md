@@ -3,12 +3,11 @@
 
 ## IsoWeek.GetFirstDate() Method
 
-TODO  
-DateOnly?
+TODO
 
 ```csharp
-public System.DateTime GetFirstDate();
+public DateOnly GetFirstDate();
 ```
 
 #### Returns
-[System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')
+[System.DateOnly](https://docs.microsoft.com/en-us/dotnet/api/System.DateOnly 'System.DateOnly')

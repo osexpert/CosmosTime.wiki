@@ -47,12 +47,11 @@ Implements [System.IEquatable&lt;](https://docs.microsoft.com/en-us/dotnet/api/S
 | [FromUnspecifiedDateTime(DateTime, TimeZoneInfo)](CosmosTime.UtcTime.FromUnspecifiedDateTime(System.DateTime,System.TimeZoneInfo) 'CosmosTime.UtcTime.FromUnspecifiedDateTime(System.DateTime, System.TimeZoneInfo)') | TODO |
 | [FromUtcDateTime(DateTime)](CosmosTime.UtcTime.FromUtcDateTime(System.DateTime) 'CosmosTime.UtcTime.FromUtcDateTime(System.DateTime)') | DateTime must be Kind Utc, else will throw |
 | [GetHashCode()](CosmosTime.UtcTime.GetHashCode() 'CosmosTime.UtcTime.GetHashCode()') | Returns the hash code for this instance. |
-| [Parse(string)](CosmosTime.UtcTime.Parse(string) 'CosmosTime.UtcTime.Parse(string)') | Only allows {utc}Z or {local}[+-]{offset} |
+| [Parse(string)](CosmosTime.UtcTime.Parse(string) 'CosmosTime.UtcTime.Parse(string)') | Only allows Iso formats {utc}Z or {local}[+-]{offset} |
 | [Parse(string, Func&lt;DateTimeOffset,TimeSpan&gt;)](CosmosTime.UtcTime.Parse(string,System.Func_System.DateTimeOffset,System.TimeSpan_) 'CosmosTime.UtcTime.Parse(string, System.Func<System.DateTimeOffset,System.TimeSpan>)') | TODO |
 | [ParseCosmosDb(string)](CosmosTime.UtcTime.ParseCosmosDb(string) 'CosmosTime.UtcTime.ParseCosmosDb(string)') | Parse Utc fixed length format with 28 chars and ending with Z.<br/>Example: 2020-01-20T12:13:14.0000000Z |
 | [ToCosmosDb()](CosmosTime.UtcTime.ToCosmosDb() 'CosmosTime.UtcTime.ToCosmosDb()') | Fixed length (28 chars) Iso format in Utc.<br/>Example: 2020-01-20T12:13:14.0000000Z |
 | [ToString()](CosmosTime.UtcTime.ToString() 'CosmosTime.UtcTime.ToString()') | Iso format with variable length milliseconds in utc (Z)<br/>Examples: <br/>2020-01-20T12:13:14.1234Z<br/>2020-01-20T12:13:14.123Z<br/>2020-01-20T12:13:14.123456Z |
-| [ToString(string)](CosmosTime.UtcTime.ToString(string) 'CosmosTime.UtcTime.ToString(string)') | Invariant culture |
 | [TryParse(string, UtcTime)](CosmosTime.UtcTime.TryParse(string,CosmosTime.UtcTime) 'CosmosTime.UtcTime.TryParse(string, CosmosTime.UtcTime)') | Parse any Iso time in utc or local[+-]offset. Example:<br/><br/><br/>2020-01-01Z<br/><br/>2020-01-01T12:12:12Z<br/><br/>2020-01-01T12:12:12.123Z<br/><br/>2020-01-01T12:12:12.123+00:30<br/><br/>Time without zone can not be parsed. Example:<br/><br/><br/>2020-01-01T12:12:12.123 |
 | [TryParse(string, UtcTime, Func&lt;DateTimeOffset,TimeSpan&gt;)](CosmosTime.UtcTime.TryParse(string,CosmosTime.UtcTime,System.Func_System.DateTimeOffset,System.TimeSpan_) 'CosmosTime.UtcTime.TryParse(string, CosmosTime.UtcTime, System.Func<System.DateTimeOffset,System.TimeSpan>)') | TODO |
 

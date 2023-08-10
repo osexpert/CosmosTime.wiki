@@ -3,7 +3,7 @@
 
 ## IanaTimeZone.GetIanaIds() Method
 
-TODO
+Get mapped-from ianaId's
 
 ```csharp
 public static System.Collections.Generic.IEnumerable<string> GetIanaIds();

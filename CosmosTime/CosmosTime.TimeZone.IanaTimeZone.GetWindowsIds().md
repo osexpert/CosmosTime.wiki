@@ -3,7 +3,7 @@
 
 ## IanaTimeZone.GetWindowsIds() Method
 
-TODO
+Get mapped-from windowsId's
 
 ```csharp
 public static System.Collections.Generic.IEnumerable<string> GetWindowsIds();

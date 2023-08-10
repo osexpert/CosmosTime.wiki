@@ -20,6 +20,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 | [GetWeek(this ZoneTime)](CosmosTime.CosmosTimeExtensions.GetWeek(thisCosmosTime.ZoneTime) 'CosmosTime.CosmosTimeExtensions.GetWeek(this CosmosTime.ZoneTime)') | TODO |
 | [GetWeek(this DateTime)](CosmosTime.CosmosTimeExtensions.GetWeek(thisSystem.DateTime) 'CosmosTime.CosmosTimeExtensions.GetWeek(this System.DateTime)') | TODO |
 | [ToClockTime(this ZoneTime)](CosmosTime.CosmosTimeExtensions.ToClockTime(thisCosmosTime.ZoneTime) 'CosmosTime.CosmosTimeExtensions.ToClockTime(this CosmosTime.ZoneTime)') | TODO |
+| [ToIsoString(this DateOnly)](CosmosTime.CosmosTimeExtensions.ToIsoString(thisDateOnly) 'CosmosTime.CosmosTimeExtensions.ToIsoString(this DateOnly)') | TODO |
+| [ToIsoString(this TimeOnly)](CosmosTime.CosmosTimeExtensions.ToIsoString(thisTimeOnly) 'CosmosTime.CosmosTimeExtensions.ToIsoString(this TimeOnly)') | TODO |
 | [ToOffsetTime(this UtcTime, TimeSpan)](CosmosTime.CosmosTimeExtensions.ToOffsetTime(thisCosmosTime.UtcTime,System.TimeSpan) 'CosmosTime.CosmosTimeExtensions.ToOffsetTime(this CosmosTime.UtcTime, System.TimeSpan)') | TODO |
 | [ToOffsetTime(this DateTimeOffset)](CosmosTime.CosmosTimeExtensions.ToOffsetTime(thisSystem.DateTimeOffset) 'CosmosTime.CosmosTimeExtensions.ToOffsetTime(this System.DateTimeOffset)') | TODO |
 | [ToOffsetTime(this Nullable&lt;DateTimeOffset&gt;)](CosmosTime.CosmosTimeExtensions.ToOffsetTime(thisSystem.Nullable_System.DateTimeOffset_) 'CosmosTime.CosmosTimeExtensions.ToOffsetTime(this System.Nullable<System.DateTimeOffset>)') | TODO |
